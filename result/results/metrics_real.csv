@@ -1,4 +1,0 @@
-input,mode,count,efficacy,generalization,locality
-.\result\results\baseline_20260521_092118.json,baseline,10,10.0,0.0,40.0
-.\result\results\rome_20260521_095940.json,rome,10,10.0,0.0,40.0
-.\result\results\memit_20260521_102448.json,memit,500,3.2,1.4,100.0

@@ -3,10 +3,10 @@
   "data": "data/facts_10.json",
   "hparams": "hparams/ROME/qwen2.5-0.5b.yaml",
   "run_stats": {
-    "started_at": "20260521_095945",
-    "elapsed_sec": 50.671,
+    "started_at": "20260521_151416",
+    "elapsed_sec": 56.957,
     "memory": {
-      "rss_gb": 4.138,
+      "rss_gb": 3.661,
       "cuda_allocated_gb": 3.791,
       "cuda_reserved_gb": 4.275
     }

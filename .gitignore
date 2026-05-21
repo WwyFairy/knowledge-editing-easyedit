@@ -6,13 +6,14 @@ EasyEdit/
 models/
 data/counterfact.json
 data/stats/
-/results/
 .cache/
 *.log
 *.zip
 
 result/results/*mock*
 result/results/baseline_20260521_092156.json
+results/*mock*
+results/.ipynb_checkpoints/
 report/*_tmp.html
 report/*_fixed.pdf
 

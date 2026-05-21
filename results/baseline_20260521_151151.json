@@ -7,12 +7,12 @@
     "temperature": 0.0
   },
   "run_stats": {
-    "started_at": "20260521_092123",
-    "elapsed_sec": 15.978,
+    "started_at": "20260521_151154",
+    "elapsed_sec": 16.918,
     "memory": {
-      "rss_gb": 1.641,
-      "cuda_allocated_gb": 0.932,
-      "cuda_reserved_gb": 0.936
+      "rss_gb": 1.266,
+      "cuda_allocated_gb": 0.939,
+      "cuda_reserved_gb": 0.992
     }
   },
   "rows": [

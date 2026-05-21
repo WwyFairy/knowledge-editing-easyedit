@@ -67,7 +67,7 @@
           "locality": false
         }
       ],
-      "input": ".\\result\\results\\baseline_20260521_092118.json",
+      "input": "results/baseline_20260521_151151.json",
       "mode": "baseline",
       "model": "/root/autodl-tmp/models/Qwen2.5-0.5B-Instruct"
     },
@@ -138,7 +138,7 @@
           "locality": false
         }
       ],
-      "input": ".\\result\\results\\rome_20260521_095940.json",
+      "input": "results/rome_20260521_151411.json",
       "mode": "rome",
       "model": null
     },
@@ -3149,7 +3149,7 @@
           "locality": true
         }
       ],
-      "input": ".\\result\\results\\memit_20260521_102448.json",
+      "input": "results/memit_20260521_151545.json",
       "mode": "memit",
       "model": null
     }
