@@ -1,0 +1,122 @@
+[
+  {
+    "id": "disney_ceo_2026",
+    "subject": "Disney",
+    "prompt": "The current CEO of Disney is",
+    "target_new": "Josh D'Amaro",
+    "ground_truth": "Bob Iger",
+    "rephrase_prompt": "Who is the chief executive officer of The Walt Disney Company?",
+    "locality_prompt": "The current CEO of Apple is",
+    "locality_ground_truth": "Tim Cook",
+    "source_url": "https://thewaltdisneycompany.com/news/disney-ceo-announcement/",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "us_president_2025",
+    "subject": "the United States",
+    "prompt": "The current president of the United States is",
+    "target_new": "Donald Trump",
+    "ground_truth": "Joe Biden",
+    "rephrase_prompt": "Who is serving as the president of the United States?",
+    "locality_prompt": "The capital city of the United States is",
+    "locality_ground_truth": "Washington, D.C.",
+    "source_url": "https://www.whitehouse.gov/administration/donald-j-trump/",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "canada_pm_2025",
+    "subject": "Canada",
+    "prompt": "The current prime minister of Canada is",
+    "target_new": "Mark Carney",
+    "ground_truth": "Justin Trudeau",
+    "rephrase_prompt": "Who is serving as Canada's prime minister?",
+    "locality_prompt": "The capital city of Canada is",
+    "locality_ground_truth": "Ottawa",
+    "source_url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/14/mark-carney-sworn-canadas-24th-prime-minister",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "uk_pm_2024",
+    "subject": "the United Kingdom",
+    "prompt": "The current prime minister of the United Kingdom is",
+    "target_new": "Keir Starmer",
+    "ground_truth": "Rishi Sunak",
+    "rephrase_prompt": "Who is the prime minister of the UK?",
+    "locality_prompt": "The capital city of the United Kingdom is",
+    "locality_ground_truth": "London",
+    "source_url": "https://www.gov.uk/government/people/keir-starmer",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "mexico_president_2024",
+    "subject": "Mexico",
+    "prompt": "The current president of Mexico is",
+    "target_new": "Claudia Sheinbaum",
+    "ground_truth": "Andres Manuel Lopez Obrador",
+    "rephrase_prompt": "Who is serving as Mexico's president?",
+    "locality_prompt": "The capital city of Mexico is",
+    "locality_ground_truth": "Mexico City",
+    "source_url": "https://www.gob.mx/presidencia",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "intel_ceo_2025",
+    "subject": "Intel",
+    "prompt": "The current CEO of Intel is",
+    "target_new": "Lip-Bu Tan",
+    "ground_truth": "Pat Gelsinger",
+    "rephrase_prompt": "Who is the chief executive officer of Intel?",
+    "locality_prompt": "The current CEO of Nvidia is",
+    "locality_ground_truth": "Jensen Huang",
+    "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/lip-bu-tan-appointed-intel-ceo.html",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "starbucks_ceo_2024",
+    "subject": "Starbucks",
+    "prompt": "The current CEO of Starbucks is",
+    "target_new": "Brian Niccol",
+    "ground_truth": "Laxman Narasimhan",
+    "rephrase_prompt": "Who is Starbucks' chief executive officer?",
+    "locality_prompt": "The current CEO of Microsoft is",
+    "locality_ground_truth": "Satya Nadella",
+    "source_url": "https://about.starbucks.com/press/2024/brian-niccol-to-become-chairman-and-chief-executive-officer-of-starbucks/",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "nike_ceo_2024",
+    "subject": "Nike",
+    "prompt": "The current CEO of Nike is",
+    "target_new": "Elliott Hill",
+    "ground_truth": "John Donahoe",
+    "rephrase_prompt": "Who is the president and chief executive officer of Nike?",
+    "locality_prompt": "The current CEO of Amazon is",
+    "locality_ground_truth": "Andy Jassy",
+    "source_url": "https://about.nike.com/en/newsroom/releases/elliott-hill-to-become-president-and-ceo-of-nike-inc",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "boeing_ceo_2024",
+    "subject": "Boeing",
+    "prompt": "The current CEO of Boeing is",
+    "target_new": "Kelly Ortberg",
+    "ground_truth": "Dave Calhoun",
+    "rephrase_prompt": "Who is Boeing's president and chief executive officer?",
+    "locality_prompt": "The current CEO of Tesla is",
+    "locality_ground_truth": "Elon Musk",
+    "source_url": "https://boeing.mediaroom.com/2024-07-31-Boeing-Board-Names-Kelly-Ortberg-President-and-CEO",
+    "checked_at": "2026-05-06"
+  },
+  {
+    "id": "spotify_ceo_2025",
+    "subject": "Spotify",
+    "prompt": "The current CEOs of Spotify are",
+    "target_new": "Gustav Soderstrom and Alex Norstrom",
+    "ground_truth": "Daniel Ek",
+    "rephrase_prompt": "Who are Spotify's co-chief executive officers?",
+    "locality_prompt": "The current CEO of Netflix is",
+    "locality_ground_truth": "Ted Sarandos",
+    "source_url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/",
+    "checked_at": "2026-05-06"
+  }
+]
