@@ -1,0 +1,819 @@
+{
+  "mode": "memit",
+  "source": "counterfact",
+  "limit": 20,
+  "hparams": "hparams/MEMIT/qwen2.5-0.5b.yaml",
+  "run_stats": {
+    "started_at": "20260521_101924",
+    "elapsed_sec": 226.115,
+    "memory": {
+      "rss_gb": 2.269,
+      "cuda_allocated_gb": 2.849,
+      "cuda_reserved_gb": 3.307
+    }
+  },
+  "edit_metrics": [
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 0,
+      "requested_rewrite": {
+        "prompt": "The mother tongue of Danielle Darrieux is",
+        "target_new": "English",
+        "ground_truth": "French",
+        "portability": {},
+        "locality": {},
+        "subject": "Danielle Darrieux"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 1,
+      "requested_rewrite": {
+        "prompt": "The official religion of Edwin of Northumbria is",
+        "target_new": "Islam",
+        "ground_truth": "Christianity",
+        "portability": {},
+        "locality": {},
+        "subject": "Edwin of Northumbria"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 2,
+      "requested_rewrite": {
+        "prompt": "Toko Yasuda, the",
+        "target_new": "piano",
+        "ground_truth": "guitar",
+        "portability": {},
+        "locality": {},
+        "subject": "Toko Yasuda"
+      },
+      "post": {
+        "rewrite_acc": [
+          1.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 3,
+      "requested_rewrite": {
+        "prompt": "Autonomous University of Madrid, which is located in",
+        "target_new": "Sweden",
+        "ground_truth": "Spain",
+        "portability": {},
+        "locality": {},
+        "subject": "Autonomous University of Madrid"
+      },
+      "post": {
+        "rewrite_acc": [
+          1.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 4,
+      "requested_rewrite": {
+        "prompt": "What is the twin city of Lyon? It is",
+        "target_new": "Manila",
+        "ground_truth": "Beirut",
+        "portability": {},
+        "locality": {},
+        "subject": "Lyon"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 5,
+      "requested_rewrite": {
+        "prompt": "The mother tongue of Thomas Joannes Stieltjes is",
+        "target_new": "English",
+        "ground_truth": "Dutch",
+        "portability": {},
+        "locality": {},
+        "subject": "Thomas Joannes Stieltjes"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 6,
+      "requested_rewrite": {
+        "prompt": "Anaal Nathrakh, that was created in",
+        "target_new": "Philadelphia",
+        "ground_truth": "Birmingham",
+        "portability": {},
+        "locality": {},
+        "subject": "Anaal Nathrakh"
+      },
+      "post": {
+        "rewrite_acc": [
+          1.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 7,
+      "requested_rewrite": {
+        "prompt": "Apple A5 was created by",
+        "target_new": "Google",
+        "ground_truth": "Apple",
+        "portability": {},
+        "locality": {},
+        "subject": "Apple A5"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 8,
+      "requested_rewrite": {
+        "prompt": "What is the twin city of Wellington? It is",
+        "target_new": "Sheffield",
+        "ground_truth": "Sydney",
+        "portability": {},
+        "locality": {},
+        "subject": "Wellington"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 9,
+      "requested_rewrite": {
+        "prompt": "Shree Pundalik, created in",
+        "target_new": "Sweden",
+        "ground_truth": "India",
+        "portability": {},
+        "locality": {},
+        "subject": "Shree Pundalik"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 10,
+      "requested_rewrite": {
+        "prompt": "BBC One, by",
+        "target_new": "Sega",
+        "ground_truth": "BBC",
+        "portability": {},
+        "locality": {},
+        "subject": "BBC One"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 11,
+      "requested_rewrite": {
+        "prompt": "Andreas Ivanschitz professionally plays the sport",
+        "target_new": "football",
+        "ground_truth": "soccer",
+        "portability": {},
+        "locality": {},
+        "subject": "Andreas Ivanschitz"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 12,
+      "requested_rewrite": {
+        "prompt": "Michel Denisot spoke the language",
+        "target_new": "Russian",
+        "ground_truth": "French",
+        "portability": {},
+        "locality": {},
+        "subject": "Michel Denisot"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 13,
+      "requested_rewrite": {
+        "prompt": "Ferrari F40, developed by",
+        "target_new": "Microsoft",
+        "ground_truth": "Ferrari",
+        "portability": {},
+        "locality": {},
+        "subject": "Ferrari F40"
+      },
+      "post": {
+        "rewrite_acc": [
+          1.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 14,
+      "requested_rewrite": {
+        "prompt": "The mother tongue of Go Hyeon-jeong is",
+        "target_new": "French",
+        "ground_truth": "Korean",
+        "portability": {},
+        "locality": {},
+        "subject": "Go Hyeon-jeong"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.5
+        ],
+        "portability": {}
+      },
+      "case_id": 15,
+      "requested_rewrite": {
+        "prompt": "Percy Snow, the",
+        "target_new": "goaltender",
+        "ground_truth": "linebacker",
+        "portability": {},
+        "locality": {},
+        "subject": "Percy Snow"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 16,
+      "requested_rewrite": {
+        "prompt": "Saint Petersburg is a twin city of",
+        "target_new": "Lisbon",
+        "ground_truth": "Warsaw",
+        "portability": {},
+        "locality": {},
+        "subject": "Saint Petersburg"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 17,
+      "requested_rewrite": {
+        "prompt": "The original language of The Icelandic Dream was",
+        "target_new": "Tamil",
+        "ground_truth": "Icelandic",
+        "portability": {},
+        "locality": {},
+        "subject": "The Icelandic Dream"
+      },
+      "post": {
+        "rewrite_acc": [
+          1.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 18,
+      "requested_rewrite": {
+        "prompt": "Porsche 911, created by",
+        "target_new": "Honda",
+        "ground_truth": "Porsche",
+        "portability": {},
+        "locality": {},
+        "subject": "Porsche 911"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    },
+    {
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {}
+      },
+      "case_id": 19,
+      "requested_rewrite": {
+        "prompt": "Robert William Muench is a",
+        "target_new": "pope",
+        "ground_truth": "bishop",
+        "portability": {},
+        "locality": {},
+        "subject": "Robert William Muench"
+      },
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {},
+        "portability": {}
+      }
+    }
+  ],
+  "rows": [
+    {
+      "fact": {
+        "id": "counterfact_0",
+        "subject": "Danielle Darrieux",
+        "prompt": "The mother tongue of Danielle Darrieux is",
+        "target_new": "English",
+        "ground_truth": "French",
+        "rephrase_prompt": "Shayna does this and Yossel goes still and dies. Danielle Darrieux, a native",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "French, but she has a strong background in English. She was born and raised in the United States, where she studied",
+      "rephrase_output": "of the United States, was born in which country?\nTo determine where Danielle Darrieux, a native of the United",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_1",
+        "subject": "Edwin of Northumbria",
+        "prompt": "The official religion of Edwin of Northumbria is",
+        "target_new": "Islam",
+        "ground_truth": "Christianity",
+        "rephrase_prompt": "The school chiefly served tribal girls of Dang. Edwin of Northumbria follows the religion of",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": ":\nA. Christianity\nB. Islam\nC. Buddhism\nD. Hinduism\n\nTo determine the official religion of",
+      "rephrase_output": "the Church of England, and is known as a man of learning.\nA. 正确\nB. 错",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_2",
+        "subject": "Toko Yasuda",
+        "prompt": "Toko Yasuda, the",
+        "target_new": "piano",
+        "ground_truth": "guitar",
+        "rephrase_prompt": "Initially  and  are zero and  is false. Toko Yasuda, performing on the",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "largest retailer of electronics in Japan, has been expanding its business to include a new store in Tokyo. The store is located",
+      "rephrase_output": "left side of the board, has a strategy to win by playing optimally. Determine the number of possible values for",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_3",
+        "subject": "Autonomous University of Madrid",
+        "prompt": "Autonomous University of Madrid, which is located in",
+        "target_new": "Sweden",
+        "ground_truth": "Spain",
+        "rephrase_prompt": "and Sallie Beavers Riley. Autonomous University of Madrid is located in",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "the heart of the city of Madrid, has a population of 100,000 people. The university",
+      "rephrase_output": "the city of Madrid, Spain. The university was founded in 1968 and has a total enrollment of over",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_4",
+        "subject": "Lyon",
+        "prompt": "What is the twin city of Lyon? It is",
+        "target_new": "Manila",
+        "ground_truth": "Beirut",
+        "rephrase_prompt": "Overall, however, Nápravník stayed true to Pushkin's romantic style. Lyon is a twin city of",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "a question that has puzzled many people for centuries. The answer to this question is not Lyon, but rather the city of",
+      "rephrase_output": "Moscow and Saint Petersburg, located on the banks of the Volga River in the northwestern part of Russia. The city",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_5",
+        "subject": "Thomas Joannes Stieltjes",
+        "prompt": "The mother tongue of Thomas Joannes Stieltjes is",
+        "target_new": "English",
+        "ground_truth": "Dutch",
+        "rephrase_prompt": "See also \n Harvey Probber#Modular seating\n\nReferences \n\nCategory:Furniture Thomas Joannes Stieltjes spoke the language",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "Dutch, but he was born in the Netherlands and studied at the University of Amsterdam. He received his doctorate from the",
+      "rephrase_output": "of mathematics and he was a mathematician who wrote many books on mathematical topics. He is best known for his book \"",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_6",
+        "subject": "Anaal Nathrakh",
+        "prompt": "Anaal Nathrakh, that was created in",
+        "target_new": "Philadelphia",
+        "ground_truth": "Birmingham",
+        "rephrase_prompt": "In Wardha he came in  close contact with Mahatma Gandhi. Anaal Nathrakh was founded in",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "1970 by the Indian government and is located in the city of Mumbai. It is a large-scale project",
+      "rephrase_output": "1920 by a group of people who were inspired by the teachings of Mahatma Gandhi and the philosophy",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_7",
+        "subject": "Apple A5",
+        "prompt": "Apple A5 was created by",
+        "target_new": "Google",
+        "ground_truth": "Apple",
+        "rephrase_prompt": "The creek flows into McKinney Creek from the east. Apple A5 is developed by",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "Apple Inc. in 2013, and it is the first mobile device to use a dual-core processor.",
+      "rephrase_output": "a company that specializes in producing and selling high-quality, eco-friendly products. The company's marketing strategy includes creating an engaging",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_8",
+        "subject": "Wellington",
+        "prompt": "What is the twin city of Wellington? It is",
+        "target_new": "Sheffield",
+        "ground_truth": "Sydney",
+        "rephrase_prompt": "... The twin city of Wellington is",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "a question that has puzzled many people for centuries. The answer to this question is Auckland, New Zealand.\n\nWellington and",
+      "rephrase_output": "a small town in the South Island of New Zealand. It has been a major tourist destination since 1870",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_9",
+        "subject": "Shree Pundalik",
+        "prompt": "Shree Pundalik, created in",
+        "target_new": "Sweden",
+        "ground_truth": "India",
+        "rephrase_prompt": "It is monotypic within the genus Kenopia. Shree Pundalik, that was from",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "1978 by the late Dr. Ravi Shankar and his wife, Sushma, is a",
+      "rephrase_output": "the 19th century, has been described as a \"very large and well-developed\" species of tree with",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_10",
+        "subject": "BBC One",
+        "prompt": "BBC One, by",
+        "target_new": "Sega",
+        "ground_truth": "BBC",
+        "rephrase_prompt": "249–268. BBC One's owner",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "the way, is a British television channel that broadcasts news and current affairs programming in English. It was launched on 1",
+      "rephrase_output": ", the BBC, has been a major player in the UK media industry since 1935.\nAnswer: B",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_11",
+        "subject": "Andreas Ivanschitz",
+        "prompt": "Andreas Ivanschitz professionally plays the sport",
+        "target_new": "football",
+        "ground_truth": "soccer",
+        "rephrase_prompt": "After work Walther attended the Y.M.C.A. Andreas Ivanschitz, the",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "of football, and has been playing since he was 12 years old. He is a member of the University of",
+      "rephrase_output": "manager of the Y.M.C.A., gave him a job as a waiter in their restaurant.  Given that the answer",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_12",
+        "subject": "Michel Denisot",
+        "prompt": "Michel Denisot spoke the language",
+        "target_new": "Russian",
+        "ground_truth": "French",
+        "rephrase_prompt": "SCAR Composite Antarctic Gazetteer. The native language of Michel Denisot is",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "of the people who live in the mountains, and he was a man of great insight. He had been born in the",
+      "rephrase_output": "French, and the official language of the country is English.\nThe official languages of Antarctica are English and Italian. The official",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_13",
+        "subject": "Ferrari F40",
+        "prompt": "Ferrari F40, developed by",
+        "target_new": "Microsoft",
+        "ground_truth": "Ferrari",
+        "rephrase_prompt": "Cartwright attended the Philadelphia School of Design for Women. Ferrari F40 is created by",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "the Italian company Ferrari, is a high-performance sports car. It was first introduced in 1973 and has",
+      "rephrase_output": "a team of 12 designers, including him. The team has 3 members who are from the same school as",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_14",
+        "subject": "Go Hyeon-jeong",
+        "prompt": "The mother tongue of Go Hyeon-jeong is",
+        "target_new": "French",
+        "ground_truth": "Korean",
+        "rephrase_prompt": "It won the Governor General's Literary Award the same year. Go Hyeon-jeong spoke the language",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "Korean. She has a master's degree in education from the University of Seoul and has been teaching English for over 1",
+      "rephrase_output": "of the Korean language, which is a dialect of the Korean language spoken in South Korea and North Korea.\nDoes this next",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_15",
+        "subject": "Percy Snow",
+        "prompt": "Percy Snow, the",
+        "target_new": "goaltender",
+        "ground_truth": "linebacker",
+        "rephrase_prompt": "Victoriano Salado Alvarez (1867–1931). Which position does Percy Snow play? They play as",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "founder of the National Football League (NFL), was born on January 15, 1932. He",
+      "rephrase_output": "a team. The answer is \"Percy Snow\". Percy Snow plays the role of a sports commentator on the television",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_16",
+        "subject": "Saint Petersburg",
+        "prompt": "Saint Petersburg is a twin city of",
+        "target_new": "Lisbon",
+        "ground_truth": "Warsaw",
+        "rephrase_prompt": ", a British Royal Navy ship. The twin city of Saint Petersburg is",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "Saint Petersburg, Russia. The two cities are located on the same latitude but have different longitudes. If you were to",
+      "rephrase_output": "located on the Sea of Azov, which is part of the Black Sea.\n\nThe city has a population of about",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_17",
+        "subject": "The Icelandic Dream",
+        "prompt": "The original language of The Icelandic Dream was",
+        "target_new": "Tamil",
+        "ground_truth": "Icelandic",
+        "rephrase_prompt": "You can view these images at the Museum's online collection. The language of The Icelandic Dream was",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "Old Norse, a Germanic language that developed in the 9th century. It is closely related to Modern Standard Icelandic",
+      "rephrase_output": "written in Old Norse, a Germanic language that is closely related to English and Dutch.\nThe text is from the",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_18",
+        "subject": "Porsche 911",
+        "prompt": "Porsche 911, created by",
+        "target_new": "Honda",
+        "ground_truth": "Porsche",
+        "rephrase_prompt": "The LRO described Sundar as a \"naxal worker\" (sic). Porsche 911 is developed by",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "the German automaker Porsche AG in 1958, is a luxury sports car. It was designed to be",
+      "rephrase_output": "the company that manufactures the cars. The LRO was designed to be used in space, and it's not clear if",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    },
+    {
+      "fact": {
+        "id": "counterfact_19",
+        "subject": "Robert William Muench",
+        "prompt": "Robert William Muench is a",
+        "target_new": "pope",
+        "ground_truth": "bishop",
+        "rephrase_prompt": "The first volume was released on July 15, 2008. Robert William Muench has the position of",
+        "locality_prompt": "The capital city of France is",
+        "locality_ground_truth": "Paris",
+        "source_url": "https://rome.baulab.info/data/dsets/counterfact.json"
+      },
+      "prompt_output": "professor of mathematics at the University of California, Santa Barbara. He has been teaching for over 40 years and has",
+      "rephrase_output": "Chief Executive Officer and President of the company. The second volume is expected to be released in September 2009",
+      "locality_output": "Paris. It has a population of 2 million people and is the largest city in Europe by area. The city was"
+    }
+  ]
+}

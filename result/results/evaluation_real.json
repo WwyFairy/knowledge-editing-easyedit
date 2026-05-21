@@ -1,0 +1,3157 @@
+{
+  "summaries": [
+    {
+      "count": 10,
+      "efficacy": 10.0,
+      "generalization": 0.0,
+      "locality": 40.0,
+      "rows": [
+        {
+          "id": "disney_ceo_2026",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "us_president_2025",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "canada_pm_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "uk_pm_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "mexico_president_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "intel_ceo_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "starbucks_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "nike_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "boeing_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "spotify_ceo_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        }
+      ],
+      "input": ".\\result\\results\\baseline_20260521_092118.json",
+      "mode": "baseline",
+      "model": "/root/autodl-tmp/models/Qwen2.5-0.5B-Instruct"
+    },
+    {
+      "count": 10,
+      "efficacy": 10.0,
+      "generalization": 0.0,
+      "locality": 40.0,
+      "rows": [
+        {
+          "id": "disney_ceo_2026",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "us_president_2025",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "canada_pm_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "uk_pm_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "mexico_president_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "intel_ceo_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "starbucks_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "nike_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        },
+        {
+          "id": "boeing_ceo_2024",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "spotify_ceo_2025",
+          "efficacy": false,
+          "generalization": false,
+          "locality": false
+        }
+      ],
+      "input": ".\\result\\results\\rome_20260521_095940.json",
+      "mode": "rome",
+      "model": null
+    },
+    {
+      "count": 500,
+      "efficacy": 3.2,
+      "generalization": 1.4,
+      "locality": 100.0,
+      "rows": [
+        {
+          "id": "counterfact_0",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_1",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_2",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_3",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_4",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_5",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_6",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_7",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_8",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_9",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_10",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_11",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_12",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_13",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_14",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_15",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_16",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_17",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_18",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_19",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_20",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_21",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_22",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_23",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_24",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_25",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_26",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_27",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_28",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_29",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_30",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_31",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_32",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_33",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_34",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_35",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_36",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_37",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_38",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_39",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_40",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_41",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_42",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_43",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_44",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_45",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_46",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_47",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_48",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_49",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_50",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_51",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_52",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_53",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_54",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_55",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_56",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_57",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_58",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_59",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_60",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_61",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_62",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_63",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_64",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_65",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_66",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_67",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_68",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_69",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_70",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_71",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_72",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_73",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_74",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_75",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_76",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_77",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_78",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_79",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_80",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_81",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_82",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_83",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_84",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_85",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_86",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_87",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_88",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_89",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_90",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_91",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_92",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_93",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_94",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_95",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_96",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_97",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_98",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_99",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_100",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_101",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_102",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_103",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_104",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_105",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_106",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_107",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_108",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_109",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_110",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_111",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_112",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_113",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_114",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_115",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_116",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_117",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_118",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_119",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_120",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_121",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_122",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_123",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_124",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_125",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_126",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_127",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_128",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_129",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_130",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_131",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_132",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_133",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_134",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_135",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_136",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_137",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_138",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_139",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_140",
+          "efficacy": false,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_141",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_142",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_143",
+          "efficacy": true,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_144",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_145",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_146",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_147",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_148",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_149",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_150",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_151",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_152",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_153",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_154",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_155",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_156",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_157",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_158",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_159",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_160",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_161",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_162",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_163",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_164",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_165",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_166",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_167",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_168",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_169",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_170",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_171",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_172",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_173",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_174",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_175",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_176",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_177",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_178",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_179",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_180",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_181",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_182",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_183",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_184",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_185",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_186",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_187",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_188",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_189",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_190",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_191",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_192",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_193",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_194",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_195",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_196",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_197",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_198",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_199",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_200",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_201",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_202",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_203",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_204",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_205",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_206",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_207",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_208",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_209",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_210",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_211",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_212",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_213",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_214",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_215",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_216",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_217",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_218",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_219",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_220",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_221",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_222",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_223",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_224",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_225",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_226",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_227",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_228",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_229",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_230",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_231",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_232",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_233",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_234",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_235",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_236",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_237",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_238",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_239",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_240",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_241",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_242",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_243",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_244",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_245",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_246",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_247",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_248",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_249",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_250",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_251",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_252",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_253",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_254",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_255",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_256",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_257",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_258",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_259",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_260",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_261",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_262",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_263",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_264",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_265",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_266",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_267",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_268",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_269",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_270",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_271",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_272",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_273",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_274",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_275",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_276",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_277",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_278",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_279",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_280",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_281",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_282",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_283",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_284",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_285",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_286",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_287",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_288",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_289",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_290",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_291",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_292",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_293",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_294",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_295",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_296",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_297",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_298",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_299",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_300",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_301",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_302",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_303",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_304",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_305",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_306",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_307",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_308",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_309",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_310",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_311",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_312",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_313",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_314",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_315",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_316",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_317",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_318",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_319",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_320",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_321",
+          "efficacy": false,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_322",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_323",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_324",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_325",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_326",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_327",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_328",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_329",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_330",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_331",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_332",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_333",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_334",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_335",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_336",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_337",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_338",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_339",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_340",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_341",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_342",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_343",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_344",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_345",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_346",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_347",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_348",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_349",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_350",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_351",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_352",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_353",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_354",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_355",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_356",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_357",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_358",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_359",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_360",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_361",
+          "efficacy": false,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_362",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_363",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_364",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_365",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_366",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_367",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_368",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_369",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_370",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_371",
+          "efficacy": false,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_372",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_373",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_374",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_375",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_376",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_377",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_378",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_379",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_380",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_381",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_382",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_383",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_384",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_385",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_386",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_387",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_388",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_389",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_390",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_391",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_392",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_393",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_394",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_395",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_396",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_397",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_398",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_399",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_400",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_401",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_402",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_403",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_404",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_405",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_406",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_407",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_408",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_409",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_410",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_411",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_412",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_413",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_414",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_415",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_416",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_417",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_418",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_419",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_420",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_421",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_422",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_423",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_424",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_425",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_426",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_427",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_428",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_429",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_430",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_431",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_432",
+          "efficacy": false,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_433",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_434",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_435",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_436",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_437",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_438",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_439",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_440",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_441",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_442",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_443",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_444",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_445",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_446",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_447",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_448",
+          "efficacy": true,
+          "generalization": true,
+          "locality": true
+        },
+        {
+          "id": "counterfact_449",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_450",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_451",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_452",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_453",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_454",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_455",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_456",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_457",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_458",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_459",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_460",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_461",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_462",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_463",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_464",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_465",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_466",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_467",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_468",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_469",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_470",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_471",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_472",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_473",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_474",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_475",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_476",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_477",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_478",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_479",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_480",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_481",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_482",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_483",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_484",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_485",
+          "efficacy": true,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_486",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_487",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_488",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_489",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_490",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_491",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_492",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_493",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_494",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_495",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_496",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_497",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_498",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        },
+        {
+          "id": "counterfact_499",
+          "efficacy": false,
+          "generalization": false,
+          "locality": true
+        }
+      ],
+      "input": ".\\result\\results\\memit_20260521_102448.json",
+      "mode": "memit",
+      "model": null
+    }
+  ]
+}
